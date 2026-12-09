@@ -67,7 +67,7 @@
   },
   {
     "build": "8",
-    "time": "2026-12-05 09:50",
+    "time": "2026-12-09 02:37",
     "commit": "f9d5203",
     "branch": "main",
     "counts": {
@@ -81,10 +81,10 @@
     "risk": 17.0,
     "gate": true,
     "timings": {
-      "gitleaks": 4,
+      "gitleaks": 2,
       "semgrep": 3,
-      "trivy": 9,
-      "zap": 49
+      "trivy": 11,
+      "zap": 55
     }
   }
 ]

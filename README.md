@@ -45,3 +45,4 @@ PYTHONPATH=security-aggregator python -m aggregator run \
 - Gate của `secure-app` phụ thuộc kết quả thật của Trivy/ZAP: nếu Trivy báo CVE mới trong thư viện, nâng phiên bản trong `secure-app/requirements.txt`.
 
 > CẢNH BÁO: `vulnerable-app` cố ý có lỗ hổng. Chỉ chạy local/CI, không public ra internet.
+# demo pr 
